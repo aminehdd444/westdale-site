@@ -1,6 +1,6 @@
 /* Westdale Immigration — en-tête, pied de page, icônes et traduction FR/EN communs à toutes les pages.
    Pour changer le menu ou le lien de réservation, c'est ici. */
-{
+(() => {
 const BOOK = "https://tidycal.com/westdale"; // à remplacer par le lien direct de l'appel découverte de 10 min
 const CICC = "https://college-ic.ca/protecting-the-public/find-an-immigration-consultant";
 
@@ -168,4 +168,4 @@ if (nav) {
 }
 apply(lang);
 document.documentElement.classList.add("wd-ready");
-}
+})();

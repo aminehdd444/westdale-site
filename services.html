@@ -263,7 +263,7 @@
 <div id="site-footer"></div>
 
 <script>
-{
+(() => {
 const SERVICES = [
   {icon:"i-compass", c:"var(--sable)",
    fr:["Explorer vos options de résidence permanente","On analyse votre profil pour repérer les programmes réalistes pour vous, et dans quel ordre les viser."],
@@ -379,7 +379,7 @@ window.PAGE_INIT = (l, d) => {
   a.append(el("span", null, d.ctaBtn)); a.insertAdjacentHTML("beforeend", WD.ic("i-right"));
   cta.append(el("p", null, d.ctaNote), a); grid.append(cta);
 };
-}
+})();
 </script>
 <script src="site.js"></script>
 </body>

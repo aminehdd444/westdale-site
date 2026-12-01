@@ -106,7 +106,7 @@
 <div id="site-footer"></div>
 
 <script>
-{
+(() => {
 const OFF = {
   ee:   {fr:"https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/entree-express.html", en:"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"},
   pcp:  {fr:"https://ircc.canada.ca/francais/centre-aide/reponse.asp?qnum=736&top=6", en:"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/provincial-nominees.html"},
@@ -507,7 +507,7 @@ window.PAGE_INIT = l => {
   $("#band-btn").href = WD.BOOK;
   renderTrust(l); renderPrograms(l); renderChips(); restart();
 };
-}
+})();
 </script>
 <script src="site.js"></script>
 </body>
