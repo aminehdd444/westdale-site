@@ -102,7 +102,7 @@ if (foot) foot.outerHTML = `<footer class="foot"><div class="wrap">
   <div class="foot-legal"><span>© ${new Date().getFullYear()} Westdale Immigration Consulting Inc. <span data-t="rights"></span></span><span data-t="footDisclaimer"></span></div>
 </div></footer>`;
 
-let lang = "fr";
+let lang = "en"; // langue à la première visite ; ensuite, le choix du visiteur est mémorisé
 try { const s = localStorage.getItem("wd-lang"); if (s === "fr" || s === "en") lang = s; } catch (e) {}
 
 if (!document.querySelector('link[rel="icon"]')) { const fav = document.createElement("link"); fav.rel = "icon"; fav.type = "image/svg+xml"; fav.href = "favicon.svg"; document.head.append(fav); }
@@ -167,4 +167,5 @@ if (nav) {
   window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
 }
 apply(lang);
+document.documentElement.classList.add("wd-ready");
 }

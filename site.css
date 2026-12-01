@@ -14,6 +14,10 @@
   --gouttiere:clamp(20px,5vw,64px);
   --section:clamp(96px,11vw,152px);--section-s:clamp(72px,8vw,112px);
   --head-gap:clamp(44px,5.5vw,72px);--page-top:clamp(40px,5vw,72px)}
+/* Cache la page le temps que le script applique la langue (évite un flash du français).
+   Si le script ne se charge pas, la page s'affiche quand même au bout de 1,5 s. */
+html:not(.wd-ready) body{opacity:0;animation:wd-reveal 0s linear 1.5s forwards}
+@keyframes wd-reveal{to{opacity:1}}
 :root[data-theme=dark],:root[data-theme=light]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{overflow-x:clip;scroll-padding-top:88px}
