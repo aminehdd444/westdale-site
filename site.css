@@ -67,9 +67,8 @@ p{margin:0}
 .seg button[aria-pressed=true]{background:var(--blanc);color:var(--encre);box-shadow:0 0 0 1px var(--ligne),0 1px 3px rgb(31 26 23 / .08)}
 .menu{display:none;align-items:center;gap:8px;height:42px;padding:0 14px 0 18px;border:1px solid var(--ligne-forte);border-radius:999px;background:var(--blanc);font:inherit;font-weight:600;font-size:14px;color:var(--encre);cursor:pointer}
 .menu .ic{width:20px;height:20px}
-html.locked{overflow:hidden}
-.sheet{position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;background:var(--creme);opacity:0;transform:translateY(-10px);transition:opacity .22s ease,transform .22s ease}
-.sheet.open{opacity:1;transform:none}
+.sheet{position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;background:var(--creme);opacity:0;transition:opacity .2s ease}
+.sheet.open{opacity:1}
 .sheet-in{flex:1 0 auto;display:flex;flex-direction:column;width:min(600px,100%);margin:0 auto;padding:0 var(--gouttiere) calc(24px + env(safe-area-inset-bottom))}
 .sheet-top{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:20px var(--gouttiere)}
 .sheet-close{width:44px;height:44px;flex:none;display:grid;place-items:center;border:1px solid var(--ligne-forte);border-radius:999px;background:var(--blanc);color:var(--encre);cursor:pointer}

@@ -123,9 +123,9 @@ window.WD = { BOOK, CICC, ic, ext };
 document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => { if (b.dataset.lang !== lang) apply(b.dataset.lang); }));
 const menuBtn = document.querySelector(".menu"), drawer = document.getElementById("drawer"), nav = document.getElementById("top");
 const still = window.matchMedia("(prefers-reduced-motion: reduce)");
-let lastFocus = null;
+let lastFocus = null, openedAt = 0;
 function openMenu() {
-  lastFocus = document.activeElement; drawer.hidden = false;
+  lastFocus = document.activeElement; drawer.hidden = false; openedAt = Date.now();
   document.documentElement.classList.add("locked"); menuBtn.setAttribute("aria-expanded", "true");
   requestAnimationFrame(() => requestAnimationFrame(() => drawer.classList.add("open")));
   drawer.querySelector(".sheet-close").focus();
@@ -152,7 +152,8 @@ if (menuBtn && drawer) {
       else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     }
   });
-  window.matchMedia("(min-width:1181px)").addEventListener("change", e => { if (e.matches) closeMenu(false); });
+  // Referme le panneau seulement si la fenêtre est vraiment passée en grand écran (pas juste après l'ouverture)
+  window.matchMedia("(min-width:1181px)").addEventListener("change", e => { if (e.matches && Date.now() - openedAt > 800 && getComputedStyle(menuBtn).display === "none") closeMenu(false); });
 }
 if (nav) {
   let lastY = window.scrollY;
