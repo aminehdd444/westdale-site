@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Westdale Immigration — Équipe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="description" content="Veronica Sepehr (RCIC, PhD), fondatrice de Westdale Immigration : son parcours, sa façon de travailler et l'histoire du nom.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="site.css">
+<style>
+.story{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,6vw,96px);align-items:center}
+.story-fig{margin:0}
+.story-fig img{aspect-ratio:4/5}
+.story-text .lead{margin-top:16px}
+.story-text .pin+.lead{margin-top:28px}
+.pin{display:inline-flex;align-items:center;gap:8px;margin-top:24px;padding:6px 14px;border-radius:999px;background:var(--blanc);border:1px solid var(--ligne);font-weight:500;font-size:13px;color:var(--encre-2)}
+.pin .leaf{width:12px;height:13px}
+@media (max-width:900px){.story{grid-template-columns:1fr}.story-fig img{aspect-ratio:4/3;object-position:50% 55%}}
+</style>
+</head>
+<body data-page="team">
+<div id="site-header"></div>
+
+<!-- Contenu repris de la page « About » de westdaleimmigration.com. Ajouter le numéro de licence CICC quand il sera disponible. -->
+<main id="main">
+  <div class="wrap bio">
+    <figure class="bio-fig"><img class="photo-big" src="veronica.jpg" alt="Veronica Sepehr" width="844" height="1055"><figcaption class="cap" data-t="caption">Veronica Sepehr (RCIC, PhD)</figcaption></figure>
+
+    <div>
+      <span class="kicker" data-t="kicker">enchantée !</span>
+      <h1 data-t="title">Une vraie personne derrière chaque dossier.</h1>
+      <p class="lead" data-t="intro1"></p>
+      <p class="lead" data-t="intro2"></p>
+      <ul class="facts">
+        <li><b data-t="fRole">Titre</b><span data-t="vRole"></span></li>
+        <li><b data-t="fEdu">Formation</b><span data-t="vEdu"></span></li>
+        <li><b data-t="fLang">Langues</b><span data-t="vLang"></span></li>
+        <li><b data-t="fRoots">Racines</b><span data-t="vRoots"></span></li>
+        <li><b data-t="fEmoji">Emoji préféré</b><span data-t="vEmoji"></span></li>
+      </ul>
+      <span class="sign" aria-hidden="true">Veronica Sepehr</span><br>
+      <a class="btn btn-line verify" id="verify" target="_blank" rel="noopener"><span data-t="verify">Vérifier une licence sur le registre du CICC</span><svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg></a>
+    </div>
+  </div>
+
+  <section class="section programs" aria-labelledby="story-title" style="padding-top:var(--section-s);padding-bottom:var(--section-s)">
+    <div class="wrap story">
+      <figure class="story-fig"><img class="photo-big" src="hamilton.jpg" alt="" width="900" height="1125" loading="lazy"><figcaption class="cap" data-t="sPhoto">Hamilton, là où tout a commencé</figcaption></figure>
+      <div class="story-text">
+        <span class="kicker" data-t="sKicker">l'histoire du nom</span>
+        <h2 class="h2" id="story-title" data-t="sTitle">Pourquoi&nbsp;«&nbsp;Westdale&nbsp;»&nbsp;?</h2>
+        <span class="pin"><svg class="leaf" aria-hidden="true"><use href="#i-leaf"/></svg><span data-t="sPin">Westdale, Hamilton (Ontario)</span></span>
+        <p class="lead" data-t="s1"></p>
+        <p class="lead" data-t="s2"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section programs" aria-labelledby="values-title" style="padding-top:var(--section-s)">
+    <div class="wrap">
+      <span class="kicker" data-t="vKicker">ma façon de travailler</span>
+      <h2 class="h2" id="values-title" data-t="vTitle">Trois engagements, à chaque dossier.</h2>
+      <div class="values">
+        <div class="value"><h3><span aria-hidden="true">1.</span><span data-t="v1"></span></h3><p data-t="v1t"></p></div>
+        <div class="value"><h3><span aria-hidden="true">2.</span><span data-t="v2"></span></h3><p data-t="v2t"></p></div>
+        <div class="value"><h3><span aria-hidden="true">3.</span><span data-t="v3"></span></h3><p data-t="v3t"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="band-title">
+    <svg class="band-path" viewBox="0 0 420 160" aria-hidden="true"><path d="M2 150 C 120 150, 260 110, 410 12"/></svg>
+    <div class="wrap">
+      <div>
+        <h2 class="h2" id="band-title" data-t="bandTitle">Faisons connaissance.</h2>
+        <p class="lead" data-t="bandLead"></p>
+      </div>
+      <div>
+        <p class="band-note" aria-hidden="true" data-t="bandNote">à très vite !</p>
+        <a class="btn btn-light" id="band-btn" target="_blank" rel="noopener"><span data-t="bandBtn">Réserver mon appel gratuit</span><svg class="ic" aria-hidden="true"><use href="#i-right"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+
+<script>
+{
+window.PAGE_T = {
+  fr:{pageTitle:"Westdale Immigration — Équipe", photoAlt:"Emplacement de la photo de Veronica Sepehr", photoHint:"Photo de Veronica à venir", caption:"Veronica Sepehr (RCIC, PhD)",
+    kicker:"enchantée !", title:"Une vraie personne derrière chaque dossier.",
+    intro1:"Bonjour, je suis Veronica Sepehr, fondatrice de Westdale Immigration et consultante réglementée en immigration canadienne (RCIC). Je crois que personne ne devrait être limité par l'endroit où il est né.",
+    intro2:"Avant Westdale, j'ai mené une carrière de recherche au Canada, dont deux ans comme chercheuse principale pour arrivein.com, puis près de dix ans dans la plus grande banque du pays, où j'ai dirigé les opérations d'une application financière pour enfants. J'ai aussi accompagné des nouveaux arrivants pendant plusieurs années dans leur entrée sur le marché du travail canadien.",
+    fRole:"Titre", vRole:"Fondatrice · consultante réglementée en immigration canadienne (RCIC)",
+    fEdu:"Formation", vEdu:"Doctorat en économie politique mondiale (Balsillie School of International Affairs) · Diplôme d'études supérieures en droit de l'immigration et de la citoyenneté (Université Queen's)",
+    fLang:"Langues", vLang:"Anglais, espagnol",
+    fEmoji:"Emoji préféré", vEmoji:"🌶️ (vous le croiserez ici et là sur le site)", fRoots:"Racines", vRoots:"Brandon, Hamilton et Toronto · citoyenne canadienne depuis 2015",
+    verify:"Vérifier une licence sur le registre du CICC",
+    sKicker:"l'histoire du nom", sTitle:"Pourquoi\u00a0«\u00a0Westdale\u00a0»\u00a0?", sPin:"Westdale, Hamilton (Ontario)", sPhoto:"Hamilton, là où tout a commencé",
+    s1:"En 2008, j'ai rencontré celui qui est aujourd'hui mon mari lors d'une séance « Comment immigrer au Canada » organisée par l'Université McMaster. Il était lui aussi étudiant international.",
+    s2:"Notre premier rendez-vous a eu lieu à Westdale, un quartier de Hamilton tout près du campus. Le cabinet porte ce nom en souvenir de l'endroit où notre propre parcours a commencé.",
+    vKicker:"ma façon de travailler", vTitle:"Trois engagements, à chaque dossier.",
+    v1:"La recherche d'abord", v1t:"Les règles changent vite. Chaque conseil s'appuie sur une information à jour et sur une vraie méthode de recherche.",
+    v2:"Du sur-mesure", v2t:"Pas de solution toute faite : la stratégie part de votre situation et de vos objectifs.",
+    v3:"À vos côtés", v3t:"Du premier appel jusqu'à la résidence permanente et la citoyenneté, avec un réseau de professionnels de l'immigration si besoin.",
+    bandTitle:"Faisons connaissance.", bandLead:"10 minutes, en ligne, pour parler de votre projet et voir si nous sommes faits pour travailler ensemble.", bandNote:"à très vite !", bandBtn:"Réserver mon appel gratuit"},
+  en:{pageTitle:"Westdale Immigration — Team", photoAlt:"Placeholder for Veronica Sepehr's photo", photoHint:"Veronica's photo coming soon", caption:"Veronica Sepehr (RCIC, PhD)",
+    kicker:"nice to meet you!", title:"A real person behind every file.",
+    intro1:"Hi, I'm Veronica Sepehr, founder of Westdale Immigration and a Regulated Canadian Immigration Consultant (RCIC). I believe no one should be limited by where they were born.",
+    intro2:"Before Westdale, I built a research career in Canada, including two years as lead researcher for arrivein.com, then nearly a decade at the country's largest bank, where I was Director of Operations for a financial app for kids. I also spent several years mentoring newcomers as they entered the Canadian job market.",
+    fRole:"Title", vRole:"Founder · Regulated Canadian Immigration Consultant (RCIC)",
+    fEdu:"Education", vEdu:"PhD in Global Political Economy (Balsillie School of International Affairs) · Graduate Diploma in Immigration and Citizenship Law (Queen's University)",
+    fLang:"Languages", vLang:"English, Spanish",
+    fEmoji:"Favourite emoji", vEmoji:"🌶️ (you'll spot it here and there on the site)", fRoots:"Roots", vRoots:"Brandon, Hamilton and Toronto · Canadian citizen since 2015",
+    verify:"Check a licence on the CICC register",
+    sKicker:"the story behind the name", sTitle:"Why “Westdale”?", sPin:"Westdale, Hamilton (Ontario)", sPhoto:"Hamilton, where it all began",
+    s1:"In 2008, I met the man who is now my husband at a “How to Immigrate to Canada” session run by McMaster University. He was an international student too.",
+    s2:"Our first date was in Westdale, a Hamilton neighbourhood right next to campus. The firm is named after it, in memory of where our own journey began.",
+    vKicker:"how I work", vTitle:"Three commitments, on every file.",
+    v1:"Research first", v1t:"Rules change fast. Every piece of advice is grounded in up-to-date information and a real research method.",
+    v2:"Tailored", v2t:"No one-size-fits-all: the strategy starts from your situation and your goals.",
+    v3:"By your side", v3t:"From the first call to permanent residence and citizenship, with a network of immigration professionals when needed.",
+    bandTitle:"Let's get acquainted.", bandLead:"10 minutes, online, to talk about your plans and see if we're a good fit.", bandNote:"talk soon!", bandBtn:"Book my free call"}
+};
+window.PAGE_INIT = () => {
+  document.getElementById("band-btn").href = WD.BOOK;
+  document.getElementById("verify").href = WD.CICC;
+};
+}
+</script>
+<script src="site.js"></script>
+</body>
+</html>

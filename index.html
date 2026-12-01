@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Westdale Immigration — Accueil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="description" content="Westdale Immigration : consultante réglementée (RCIC) pour l'Entrée express, le PTPD, le PCP, le parrainage du conjoint et la prolongation de statut, hors Québec. Appel gratuit de 10 minutes.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="site.css">
+</head>
+<body data-page="home">
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="hero" aria-labelledby="titre">
+    <div class="intro">
+      <p class="eyebrow"><svg class="leaf" aria-hidden="true"><use href="#i-leaf"/></svg><span class="l" data-t="eyebrow">Consultante réglementée CICC</span><span class="s" data-t="eyebrowS">Consultante réglementée CICC</span></p>
+      <h1 id="titre"><span data-t="h1a">Entrée express, PTPD, PCP…</span><br><span data-t="h1b">Pas besoin de</span> <span class="mark"><span data-t="h1c">tout comprendre.</span><svg viewBox="0 0 500 22" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 13.6 C 90 6.6, 210 4.8, 310 7.9 S 450 12.1, 497 4.4"/><path pathLength="1" d="M35 18.9 C 170 14, 330 13.2, 480 14.5"/></svg></span></h1>
+      <p class="lead"><span class="l" data-t="lede">Chaque projet d'immigration est une histoire personnelle. Racontez-nous la vôtre : on vous aide à trouver le bon chemin, à votre rythme.</span><span class="s" data-t="ledeS">Chaque projet est une histoire personnelle. Racontez-nous la vôtre, on vous aide à trouver le bon chemin.</span></p>
+      <svg class="flight" viewBox="0 0 280 120" aria-hidden="true"><path d="M4 112 C 70 116, 150 96, 238 30" stroke-dasharray="2 7"/><g transform="translate(236 8) rotate(-38 12 12)"><path d="M16 10h4a2 2 0 0 1 0 4h-4l-4 7h-3l2 -7h-4l-2 2h-3l2 -4l-2 -4h3l2 2h4l-2 -7h3z"/></g></svg>
+    </div>
+
+    <div class="stage">
+      <p class="note note-l" aria-hidden="true" data-t="noteL"></p>
+      <svg class="arrow arrow-l" viewBox="0 0 110 60" aria-hidden="true"><path d="M4 30 C 30 52, 70 50, 104 22"/><path d="M92 24 L104 22 L100 33"/></svg>
+      <p class="note note-r" aria-hidden="true" data-t="noteR"></p>
+      <svg class="arrow arrow-r" viewBox="0 0 100 56" aria-hidden="true"><path d="M96 6 C 74 34, 40 44, 8 38"/><path d="M17 46 L8 38 L19 34"/></svg>
+      <p class="note note-m" aria-hidden="true" data-t="noteM"></p>
+      <svg class="arrow arrow-m" viewBox="0 0 40 40" aria-hidden="true"><path d="M36 6 C 18 6, 10 16, 12 34"/><path d="M16 26 L12 34 L7 27"/></svg>
+
+      <div class="chat" role="region" data-t-aria="chatLabel" aria-label="Discussion Westdale Immigration">
+        <div class="chat-head">
+          <span class="chat-logo" aria-hidden="true"><span class="emo">🌶️</span></span>
+          <div>
+            <p class="team-name" data-t="team">Westdale Immigration</p>
+            <p class="status"><span class="l" data-t="status">Quelques questions pour vous orienter</span><span class="s" data-t="statusS">Pour vous orienter</span></p>
+          </div>
+          <button class="reset" id="reset" type="button" hidden data-t-aria="resetLabel" aria-label="Recommencer la conversation"><svg class="ic" aria-hidden="true"><use href="#i-refresh"/></svg><span data-t="reset">Recommencer</span></button>
+        </div>
+        <div class="log" id="log" aria-live="polite"></div>
+        <div class="chips" id="chips"></div>
+        <form class="composer" id="composer" novalidate>
+          <label class="sr" for="q" data-t="inputLabel">Décrivez votre projet</label>
+          <input id="q" type="text" autocomplete="off" enterkeyhint="send">
+          <button class="send" type="submit" data-t-aria="send" aria-label="Envoyer"><svg class="ic" aria-hidden="true"><use href="#i-up"/></svg></button>
+        </form>
+        <p class="err" id="err" role="alert" hidden></p>
+        <p class="legal"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg><span data-t="legal">Informations générales, pas un avis juridique. Vos échanges restent confidentiels.</span></p>
+      </div>
+    </div>
+
+    <ul class="trust" id="trust"></ul>
+  </section>
+
+  <section class="human" aria-labelledby="human-title">
+    <div class="wrap human-grid">
+      <div class="duo">
+        <img class="photo-big duo-main" src="veronica.jpg" alt="Veronica Sepehr" width="844" height="1055" loading="lazy">
+        <p class="cap" data-t="hCaption">Veronica Sepehr (RCIC, PhD)</p>
+        <p class="me-note" aria-hidden="true"><span data-t="hMe">c'est moi ! 🌶️</span><svg viewBox="0 0 46 30"><path d="M42 4 C 30 6, 14 12, 6 26"/><path d="M4 16 L6 26 L15 22"/></svg></p>
+      </div>
+      <div>
+        <span class="kicker" data-t="hKicker">derrière chaque dossier</span>
+        <h2 class="h2" id="human-title" data-t="hTitle">Une histoire, pas un numéro de dossier.</h2>
+        <p class="lead" data-t="hText1">Avant d'accompagner des nouveaux arrivants, j'en ai été une : étudiante internationale, puis citoyenne canadienne depuis 2015. Les démarches, je les connais aussi de l'intérieur.</p>
+        <p class="lead" data-t="hText2">Chez Westdale, chaque stratégie s'appuie sur une recherche à jour et part de votre situation, pas d'un modèle tout fait.</p>
+        <a class="btn btn-line" href="equipe.html"><span data-t="hBtn">Faire connaissance avec Veronica</span><svg class="ic" aria-hidden="true"><use href="#i-right"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <figure class="pano">
+    <img src="moraine-wide.jpg" alt="" width="1920" height="800" loading="lazy">
+    <figcaption data-t="progPhoto">lac Moraine, Alberta</figcaption>
+  </figure>
+
+  <section class="section programs" id="programmes" aria-labelledby="prog-title">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <span class="kicker" data-t="progKicker">en bref</span>
+          <h2 class="h2" id="prog-title" data-t="progTitle">Quel programme pour votre projet ?</h2>
+          <p class="lead" data-t="progLead">Voici les principales voies pour venir au Canada, résumées simplement. Chacune renvoie vers sa source officielle pour le détail et les règles à jour.</p>
+        </div>
+        
+      </div>
+      <ul class="prog-list" id="prog-list"></ul>
+      <p class="checked" data-t="progChecked">Liens vérifiés en novembre 2026. Les règles changent souvent : en cas de doute, la source officielle fait foi.</p>
+    </div>
+  </section>
+
+  <section class="band split" aria-labelledby="band-title">
+    <div class="band-img"><img src="toronto-wide.jpg" alt="" width="1200" height="900" loading="lazy"></div>
+    <div class="band-body">
+      <p class="band-note" aria-hidden="true" data-t="bandNote">c'est gratuit !</p>
+      <h2 class="h2" id="band-title" data-t="bandTitle">Pas sûr du programme qui vous correspond ?</h2>
+      <p class="lead" data-t="bandLead">Réservez un appel découverte de 10 minutes. On regarde votre situation ensemble, et vous repartez avec une idée claire de la suite.</p>
+      <a class="btn btn-light" id="band-btn" target="_blank" rel="noopener"><span data-t="bandBtn">Réserver mon appel gratuit</span><svg class="ic" aria-hidden="true"><use href="#i-right"/></svg></a>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+
+<script>
+{
+const OFF = {
+  ee:   {fr:"https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/entree-express.html", en:"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"},
+  pcp:  {fr:"https://ircc.canada.ca/francais/centre-aide/reponse.asp?qnum=736&top=6", en:"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/provincial-nominees.html"},
+  etude:{fr:"https://www.canada.ca/fr/immigration-refugies-citoyennete/services/etudier-canada/permis-etudes/presenter-demande.html", en:"https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/apply.html"},
+  ptpd: {fr:"https://www.canada.ca/fr/immigration-refugies-citoyennete/services/etudier-canada/travail/apres-obtention-diplome/au-sujet.html", en:"https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/about.html"},
+  fam:  {fr:"https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/parrainer-membre-famille/epoux-partenaire-enfant.html", en:"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship.html"},
+  rest: {fr:"https://www.canada.ca/fr/immigration-refugies-citoyennete/services/travailler-canada/restorer.html", en:"https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/restore.html"},
+  restE:{fr:"https://www.canada.ca/fr/immigration-refugies-citoyennete/services/etudier-canada/prolongation-permis-etudes/permis-expire.html", en:"https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/extend-study-permit/expired-permit.html"},
+  scg:  {fr:"https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/entree-express/verifier-note/criteries-scg.html", en:"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html"},
+  cec:  {fr:"https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/entree-express/qui-presenter-demande/categorie-experience-canadienne.html", en:"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/canadian-experience-class.html"},
+  owp:  {fr:"https://ircc.canada.ca/francais/centre-aide/reponse.asp?qnum=1163", en:"https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1163"},
+  cf:   {fr:"https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/parrainer-membre-famille/epoux-partenaire-enfant/qui-vous-pouvez-parrainer.html", en:"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/who-you-can-sponsor.html"},
+  maint:{fr:"https://ircc.canada.ca/francais/centre-aide/reponse.asp?qnum=189&top=17", en:"https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=189&top=17"},
+  delais:{fr:"https://www.canada.ca/fr/immigration-refugies-citoyennete/services/demande/verifier-delais-traitement.html", en:"https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html"},
+  frais:{fr:"https://ircc.canada.ca/francais/information/frais/bareme.asp", en:"https://ircc.canada.ca/english/information/fees/fees.asp"}
+};
+const PROGS = [
+  {id:"prog-ee", icon:"i-work", c:"var(--sable)", links:[["ee"]],
+   fr:{name:"Entrée express", tag:"Fédéral · résidence permanente", text:"Le système en ligne d'IRCC pour les travailleurs qualifiés qui veulent vivre ailleurs qu'au Québec. Vous créez un profil, et les candidats les mieux classés sont invités à demander la résidence permanente.", help:"création du profil, demande de RP après une invitation (ITA)", src:["Canada.ca : Entrée express"]},
+   en:{name:"Express Entry", tag:"Federal · permanent residence", text:"IRCC's online system for skilled workers who plan to live outside Quebec. You create a profile, and the top-ranked candidates are invited to apply for permanent residence.", help:"profile creation, PR application after an Invitation to Apply (ITA)", src:["Canada.ca: Express Entry"]}},
+  {id:"prog-pcp", icon:"i-settle", c:"var(--rouge-doux)", qc:true, links:[["pcp"]],
+   fr:{name:"Programme des candidats des provinces (PCP)", tag:"Provincial · résidence permanente", text:"Les provinces et territoires désignent des candidats dont les compétences répondent à leurs besoins et qui veulent s'y installer. Chacun fixe ses propres critères, et certains volets passent par Entrée express. Le Québec et le Nunavut n'ont pas de PCP.", help:"explorer vos options de résidence permanente", src:["IRCC : candidats des provinces"]},
+   en:{name:"Provincial Nominee Program (PNP)", tag:"Provincial · permanent residence", text:"Provinces and territories nominate people whose skills meet their needs and who want to settle there. Each sets its own criteria, and some streams go through Express Entry. Quebec and Nunavut don't have a PNP.", help:"exploring your permanent residence options", src:["Canada.ca: provincial nominees"]}},
+  {id:"prog-etudes", icon:"i-study", c:"var(--peche)", links:[["etude"],["ptpd"]],
+   fr:{name:"Études et PTPD", tag:"Temporaire", text:"Il faut d'abord une lettre d'acceptation d'un établissement d'enseignement désigné. Après le diplôme, le permis de travail postdiplôme (PTPD) peut, sous conditions, vous permettre d'acquérir de l'expérience au Canada.", help:"demande de PTPD", src:["Canada.ca : permis d'études","Canada.ca : PTPD"]},
+   en:{name:"Study permit and PGWP", tag:"Temporary", text:"You first need a letter of acceptance from a designated learning institution. After graduation, the post-graduation work permit (PGWP) can, if you qualify, let you gain Canadian work experience.", help:"PGWP application", src:["Canada.ca: study permit","Canada.ca: PGWP"]}},
+  {id:"prog-famille", icon:"i-heart", c:"var(--sable)", links:[["fam"]],
+   fr:{name:"Parrainage d'un époux ou conjoint", tag:"Fédéral · résidence permanente", text:"Les citoyens et résidents permanents peuvent parrainer leur époux ou conjoint de fait, et leurs enfants à charge. Le répondant s'engage à subvenir à leurs besoins.", help:"demandes de parrainage d'un époux ou conjoint", src:["Canada.ca : parrainage"]},
+   en:{name:"Spousal sponsorship", tag:"Federal · permanent residence", text:"Citizens and permanent residents can sponsor their spouse or common-law partner, and dependent children. The sponsor commits to supporting them financially.", help:"spousal sponsorship applications", src:["Canada.ca: sponsorship"]}},
+  {id:"prog-statut", icon:"i-refresh", c:"var(--peche)", links:[["rest"],["restE"]],
+   fr:{name:"Prolonger ou rétablir votre statut", tag:"Temporaire", text:"Demandez la prolongation de votre permis d'études ou de travail au moins 30 jours avant son expiration. S'il a déjà expiré, vous avez en général 90 jours pour demander le rétablissement de votre statut, et vous devez cesser de travailler en attendant.", help:"prolongation de permis, rétablissement de statut", src:["Canada.ca : rétablir son statut","Canada.ca : permis d'études expiré"]},
+   en:{name:"Extend or restore your status", tag:"Temporary", text:"Apply to extend your study or work permit at least 30 days before it expires. If it has already expired, you generally have 90 days to apply to restore your status, and you must stop working in the meantime.", help:"permit extensions, restoration of status", src:["Canada.ca: restore your status","Canada.ca: expired study permit"]}}
+];
+/* Script du chat. Chaque réponse est tirée des pages officielles d'IRCC (vérifiées en novembre 2026).
+   say = messages envoyés après le choix · src = clé du lien officiel (OFF) · svc = ce que Westdale peut faire. */
+const CHAT = {
+  fr: {
+    you:"Vous", bot:"Westdale", empty:"Écrivez votre question ou choisissez un sujet.",
+    ph:"Je suis infirmière et je veux travailler en Ontario", phS:"Je veux étudier à Toronto", phReply:"Écrivez votre réponse…",
+    greet:"Bonjour ! Racontez-moi votre projet, même en quelques mots, et je vous aide à y voir clair.",
+    greetS:"Bonjour ! Racontez-moi votre projet en quelques mots, je vous aide à y voir clair.",
+    pick:"Pour vous répondre précisément, laquelle de ces situations vous ressemble le plus ?",
+    more:"Vous voulez en savoir plus sur un point ?", more2:"Autre chose ?",
+    official:"Lire la page officielle", next:"Les prochaines étapes",
+    nextCall:"Pour la suite, le plus simple est un appel découverte gratuit de 10 minutes : on regarde votre situation et on vous dit honnêtement si on peut vous aider.",
+    book:"Réserver un appel gratuit (10 min)", seeSvc:"Voir nos services", seePrice:"Voir les tarifs", restart:"Poser une autre question",
+    fallback:"Merci pour ces précisions ! Je préfère ne pas deviner : choisissez le sujet le plus proche, ou parlez directement à un consultant.",
+    faq:{
+      delais:{label:"Les délais", say:["Les délais changent souvent : ils dépendent du type de demande et du nombre de dossiers en attente.","IRCC les met à jour dans son outil en ligne. C'est la source la plus fiable, mieux vaut s'y fier qu'aux estimations qu'on lit ailleurs."], link:"Voir les délais d'IRCC"},
+      frais:{label:"Les frais", say:["Les frais du gouvernement dépendent du type de demande, et des frais de biométrie s'ajoutent parfois.","La liste officielle est sur le site d'IRCC. Nos propres honoraires sont indiqués sur la page Tarifs."], link:"Voir les frais d'IRCC"}
+    },
+    topics:[
+      {id:"etudier", icon:"i-study", label:"Étudier", q:"Super projet ! Avez-vous déjà été admis dans un établissement au Canada ?", opts:[
+        {label:"Oui, j'ai une lettre d'admission", kw:/\boui\b|admis|accept|lettre/, src:"etude",
+         say:["Bravo ! La prochaine étape, c'est la demande de permis d'études auprès d'IRCC, avec votre lettre d'acceptation.","La plupart des étudiants doivent aussi joindre une lettre d'attestation de la province (LAP), fournie par l'établissement. Depuis le 1er janvier 2026, les étudiants à la maîtrise ou au doctorat dans un établissement public n'en ont plus besoin.","Vous devrez aussi montrer que vous pouvez financer vos études et votre séjour."],
+         svc:"Une consultation permet de vérifier votre plan avant de déposer, et de préparer la suite : permis de travail après le diplôme, puis résidence permanente."},
+        {label:"Pas encore, je cherche une école", kw:/pas encore|cherch|ecole|choisi/, src:"ptpd",
+         say:["Bon réflexe de vous y prendre tôt ! Pour obtenir un permis d'études, l'établissement doit être un « établissement d'enseignement désigné » (EED).","Si vous pensez rester travailler après, vérifiez dès maintenant que le programme donne droit au permis de travail postdiplôme (PTPD). Pour les programmes collégiaux et certains programmes courts, le domaine d'études doit être lié à des professions en pénurie.","Une preuve de compétences linguistiques sera aussi demandée au moment du PTPD."],
+         svc:"Une consultation permet de choisir un programme en pensant déjà à la suite : PTPD, puis résidence permanente."},
+        {label:"Je veux rester après mes études (PTPD)", kw:/rester|apres|ptpd|pgwp|diplom|graduat/, src:"ptpd",
+         say:["Le permis de travail postdiplôme (PTPD) se demande dans les 180 jours qui suivent la confirmation que vous avez terminé votre programme, par exemple vos notes finales.","Il faut en général un programme d'au moins 8 mois dans un établissement admissible, des études à temps plein, et une preuve de compétences linguistiques.","Si votre permis d'études est encore valide quand vous déposez, vous pouvez en général travailler en attendant la décision. Et l'expérience acquise ensuite peut mener à la résidence permanente."],
+         svc:"On prépare votre demande de PTPD avec vous, pour un dossier complet et soigné."}
+      ]},
+      {id:"travailler", icon:"i-work", label:"Travailler", q:"Beau projet ! Pour bien vous orienter : avez-vous déjà une offre d'emploi au Canada ?", opts:[
+        {label:"Oui, j'ai déjà une offre d'emploi", kw:/\boui\b|offre/, src:"scg",
+         say:["Très bon point de départ. Pour la plupart des permis de travail liés à un employeur, celui-ci doit d'abord obtenir une étude d'impact sur le marché du travail (EIMT), sauf exceptions.","Pour la résidence permanente, depuis le 3 novembre 2026, une offre dans une profession à salaire élevé peut rapporter des points dans Entrée express, sans EIMT. Les autres offres ne donnent pas de points, mais peuvent compter pour l'admissibilité à certains programmes."],
+         svc:"Une consultation de 30 minutes permet de voir quel permis et quelle voie vers la résidence permanente correspondent à votre offre."},
+        {label:"Pas encore, je cherche un emploi", kw:/pas encore|cherch/, src:"ee",
+         say:["Bonne nouvelle : une offre d'emploi n'est pas obligatoire pour Entrée express. Votre score dépend surtout de votre âge, vos études, vos langues et votre expérience.","Les résultats aux tests de langue pèsent lourd, en anglais comme en français. Et certaines rondes d'invitations visent des profils précis : santé, métiers spécialisés, éducation, sciences et technologies, ou les candidats qui parlent français."],
+         svc:"On peut analyser votre profil et repérer les programmes réalistes pour vous, dans le bon ordre."},
+        {label:"Je travaille déjà au Canada", kw:/deja|travaille/, src:"cec",
+         say:["C'est un vrai atout. Avec au moins 1 an d'expérience de travail qualifié au Canada dans les 3 dernières années, vous pourriez être admissible à la catégorie de l'expérience canadienne, via Entrée express.","En attendant, surveillez votre permis : demandez sa prolongation au moins 30 jours avant l'expiration. Si vous déposez à temps, vous pouvez en général continuer à travailler aux mêmes conditions jusqu'à la décision."],
+         svc:"On peut prolonger votre permis avec vous et préparer la suite vers la résidence permanente."}
+      ]},
+      {id:"sinstaller", icon:"i-settle", label:"M'installer pour de bon", q:"On s'en occupe avec vous. Où vivez-vous aujourd'hui ?", opts:[
+        {label:"Je vis déjà au Canada", kw:/\bcanada\b|\bici\b|deja/, src:"cec",
+         say:["C'est souvent un avantage. Si vous avez au moins 1 an d'expérience de travail qualifié au Canada dans les 3 dernières années, la catégorie de l'expérience canadienne (Entrée express) est à regarder en premier.","Beaucoup de provinces ont aussi des volets pour les personnes qui y travaillent ou y ont étudié.","Une fois invité dans Entrée express, vous avez 60 jours pour déposer votre demande de résidence permanente."],
+         svc:"On peut créer votre profil Entrée express avec vous, puis préparer la demande de résidence permanente si vous êtes invité."},
+        {label:"Je vis à l'étranger", kw:/etranger|hors|pays/, src:"ee",
+         say:["C'est tout à fait possible. Le Programme des travailleurs qualifiés (fédéral) demande notamment au moins 1 an d'expérience qualifiée continue dans les 10 dernières années, et un niveau de langue suffisant (NCLC 7).","Vous créez ensuite un profil Entrée express. Les candidats les mieux classés sont invités à demander la résidence permanente, et ont alors 60 jours pour déposer leur demande."],
+         svc:"On peut créer votre profil Entrée express avec vous, puis préparer la demande de résidence permanente si vous êtes invité."},
+        {label:"Une province en particulier m'intéresse", kw:/provinc|ontario|alberta|colombie|manitoba|saskatchewan|brunswick|ecosse|terre-neuve|ile-du|yukon|territoire/, src:"pcp",
+         say:["Bonne idée : chaque province fixe ses propres critères pour désigner des candidats, selon ses besoins.","Si une province vous désigne via Entrée express, vous recevez 600 points supplémentaires : un coup de pouce considérable pour être invité.","À savoir : le Québec et le Nunavut n'ont pas de programme des candidats des provinces."],
+         svc:"On peut analyser votre profil et repérer les provinces et les programmes réalistes pour vous."}
+      ]},
+      {id:"famille", icon:"i-heart", label:"Parrainer mon conjoint", q:"C'est une belle démarche. Votre conjoint vit-il déjà au Canada ?", opts:[
+        {label:"Oui, au Canada", kw:/\boui\b|\bcanada\b|\bici\b/, src:"owp",
+         say:["Dans ce cas, la demande peut se faire depuis le Canada, si vous vivez ensemble ici.","Pendant le traitement, votre conjoint doit garder un statut valide. Il peut aussi demander un permis de travail ouvert une fois que sa demande de résidence permanente est confirmée complète.","Bon à savoir : en tant que répondant, vous vous engagez à subvenir à ses besoins pendant 3 ans après qu'il devient résident permanent."],
+         svc:"On accompagne les demandes de parrainage d'un époux ou conjoint, pour un dossier clair et bien documenté."},
+        {label:"Non, à l'étranger", kw:/\bnon\b|etranger|pays/, src:"fam",
+         say:["La demande se fait alors depuis l'étranger, dans la catégorie du regroupement familial.","Pendant le traitement, votre conjoint peut demander un visa de visiteur pour vous rejoindre. Une fois au Canada et vivant avec vous, il peut aussi demander un permis de travail ouvert.","Votre engagement de répondant dure 3 ans à partir du jour où il devient résident permanent."],
+         svc:"On accompagne les demandes de parrainage d'un époux ou conjoint, pour un dossier clair et bien documenté."},
+        {label:"Nous sommes conjoints de fait", kw:/de fait|concubin|pas marie/, src:"cf",
+         say:["Pour parrainer un conjoint de fait, vous devez vivre ensemble depuis au moins 12 mois consécutifs, sans longues séparations.","Il faudra le prouver : bail ou propriété en commun, factures, même adresse sur vos pièces d'identité…","Le genre n'a pas d'importance. Ce qui compte, c'est que la relation soit authentique."],
+         svc:"On accompagne les demandes de parrainage d'un conjoint de fait, preuves de vie commune comprises."}
+      ]},
+      {id:"statut", icon:"i-refresh", label:"Prolonger mon permis", q:"On regarde ça ensemble. Où en est votre permis ?", opts:[
+        {label:"Il expire bientôt", kw:/bientot|prochain|semaine|mois|echeance|dans \d/, src:"maint",
+         say:["Bon timing ! Demandez la prolongation au moins 30 jours avant l'expiration.","Si vous déposez avant la date d'expiration, vous conservez votre statut : vous pouvez rester au Canada et, pour un permis de travail, continuer à travailler aux mêmes conditions jusqu'à la décision.","Attention si vous voyagez pendant l'attente : les règles ne sont plus les mêmes. Mieux vaut vérifier avant de partir."],
+         svc:"On prépare votre demande de prolongation avec vous, pour qu'elle parte à temps et complète."},
+        {label:"Il a déjà expiré", kw:/a expire|est expire|deja|passe|perdu|depuis|echu/, src:"rest",
+         say:["Il faut agir vite : vous avez en général 90 jours après la perte de votre statut pour demander son rétablissement.","En attendant, vous devez cesser de travailler ou d'étudier, jusqu'à ce que votre statut soit rétabli et votre nouveau permis délivré.","La demande doit expliquer pourquoi le permis a expiré. Au-delà de 90 jours, il faut en principe quitter le Canada."],
+         svc:"On vous aide à demander le rétablissement de votre statut, avec une explication claire de votre situation."},
+        {label:"Je ne suis pas sûr", kw:/sais pas|sur\b|aucune idee/, src:"rest",
+         say:["Regardez la date d'expiration inscrite sur votre permis d'études ou de travail : c'est en général aussi la date de fin de votre statut.","Si vous êtes entré comme visiteur sans date précise, votre statut dure en général 6 mois à partir de votre entrée.","Si la date approche ou est déjà passée, n'attendez pas : les délais pour agir sont courts."],
+         svc:"Lors de l'appel gratuit, on peut vérifier avec vous où vous en êtes et ce qu'il faut faire."}
+      ]}
+    ]
+  },
+  en: {
+    you:"You", bot:"Westdale", empty:"Type your question or pick a topic.",
+    ph:"I'm a nurse and I'd like to work in Ontario", phS:"I want to study in Toronto", phReply:"Type your reply…",
+    greet:"Hi there! Tell me about your plans, even in just a few words, and I'll help you see things clearly.",
+    greetS:"Hi there! Tell me about your plans in a few words, I'll help you see things clearly.",
+    pick:"To give you a precise answer, which of these sounds most like you?",
+    more:"Want to know more about something?", more2:"Anything else?",
+    official:"Read the official page", next:"Next steps",
+    nextCall:"The easiest next step is a free 10-minute intro call: we look at your situation and tell you honestly whether we can help.",
+    book:"Book a free call (10 min)", seeSvc:"See our services", seePrice:"See pricing", restart:"Ask something else",
+    fallback:"Thanks for the details! I'd rather not guess: pick the closest topic, or talk to a consultant directly.",
+    faq:{
+      delais:{label:"Processing times", say:["Processing times change often: they depend on the type of application and how many are in the queue.","IRCC updates them in its online tool. That's the most reliable source, better than estimates you'll read elsewhere."], link:"See IRCC processing times"},
+      frais:{label:"Fees", say:["Government fees depend on the type of application, and biometrics fees sometimes apply too.","The official list is on IRCC's website. Our own fees are on the Pricing page."], link:"See IRCC fees"}
+    },
+    topics:[
+      {id:"etudier", icon:"i-study", label:"Study", q:"Great plan! Have you already been accepted by a school in Canada?", opts:[
+        {label:"Yes, I have an acceptance letter", kw:/\byes\b|accept|letter|admitted/, src:"etude",
+         say:["Congrats! The next step is your study permit application to IRCC, with your letter of acceptance.","Most students also need a provincial attestation letter (PAL), which the school provides. Since January 1, 2026, master's and doctoral students at a public school no longer need one.","You'll also need to show you can pay for your studies and living costs."],
+         svc:"A consultation lets you check your plan before you apply, and prepare what comes next: a work permit after graduation, then permanent residence."},
+        {label:"Not yet, I'm looking for a school", kw:/not yet|look|school|choos/, src:"ptpd",
+         say:["Good call starting early! To get a study permit, the school must be a designated learning institution (DLI).","If you'd like to stay and work afterwards, check now that the program qualifies for a post-graduation work permit (PGWP). For college programs and some shorter programs, the field of study must be linked to occupations in shortage.","You'll also need proof of language skills when you apply for the PGWP."],
+         svc:"A consultation helps you pick a program with the next steps in mind: PGWP, then permanent residence."},
+        {label:"I want to stay after graduating (PGWP)", kw:/stay|after|pgwp|graduat/, src:"ptpd",
+         say:["You apply for a post-graduation work permit (PGWP) within 180 days of confirmation that you've completed your program, such as your final marks.","You generally need a program of at least 8 months at an eligible school, full-time studies, and proof of language skills.","If your study permit is still valid when you apply, you can generally work while you wait for a decision. The experience you gain can then lead to permanent residence."],
+         svc:"We prepare your PGWP application with you, so it's complete and carefully put together."}
+      ]},
+      {id:"travailler", icon:"i-work", label:"Work", q:"Great plan! To point you in the right direction: do you already have a job offer in Canada?", opts:[
+        {label:"Yes, I already have a job offer", kw:/\byes\b|offer/, src:"scg",
+         say:["That's a strong start. For most employer-specific work permits, the employer first needs a Labour Market Impact Assessment (LMIA), with some exceptions.","For permanent residence, since November 3, 2026, an offer in a high-wage occupation can earn points in Express Entry, with no LMIA needed. Other offers earn no points, but can still count toward eligibility for some programs."],
+         svc:"A 30-minute consultation shows which permit and which path to permanent residence fit your offer."},
+        {label:"Not yet, I'm looking for a job", kw:/not yet|look/, src:"ee",
+         say:["Good news: you don't need a job offer for Express Entry. Your score mostly depends on your age, education, languages and experience.","Language test results carry a lot of weight, in English or French. And some invitation rounds target specific profiles: healthcare, skilled trades, education, STEM, or French speakers."],
+         svc:"We can review your profile and spot the programs that are realistic for you, in the right order."},
+        {label:"I already work in Canada", kw:/already|currently/, src:"cec",
+         say:["That's a real advantage. With at least 1 year of skilled work experience in Canada in the last 3 years, you could qualify for the Canadian Experience Class, through Express Entry.","Meanwhile, keep an eye on your permit: apply to extend it at least 30 days before it expires. If you apply on time, you can generally keep working under the same conditions until a decision."],
+         svc:"We can extend your permit with you and prepare your path to permanent residence."}
+      ]},
+      {id:"sinstaller", icon:"i-settle", label:"Settle permanently", q:"We'll work through it with you. Where do you live today?", opts:[
+        {label:"I already live in Canada", kw:/\bcanada\b|here|already/, src:"cec",
+         say:["That often helps. If you have at least 1 year of skilled work experience in Canada in the last 3 years, the Canadian Experience Class (Express Entry) is the first thing to look at.","Many provinces also have streams for people who work or studied there.","Once you're invited through Express Entry, you have 60 days to submit your permanent residence application."],
+         svc:"We can create your Express Entry profile with you, then prepare your permanent residence application if you're invited."},
+        {label:"I live abroad", kw:/abroad|outside|overseas/, src:"ee",
+         say:["That's absolutely possible. The Federal Skilled Worker Program requires, among other things, at least 1 year of continuous skilled work in the last 10 years, and a good enough language level (CLB 7).","You then create an Express Entry profile. The top-ranked candidates are invited to apply for permanent residence, and then have 60 days to submit their application."],
+         svc:"We can create your Express Entry profile with you, then prepare your permanent residence application if you're invited."},
+        {label:"I'm interested in a specific province", kw:/provinc|ontario|alberta|british columbia|\bbc\b|manitoba|saskatchewan|brunswick|nova scotia|newfoundland|prince edward|yukon|territor/, src:"pcp",
+         say:["Good idea: each province sets its own criteria to nominate candidates, based on its needs.","If a province nominates you through Express Entry, you get 600 extra points: a major boost toward an invitation.","Good to know: Quebec and Nunavut don't have a Provincial Nominee Program."],
+         svc:"We can review your profile and spot the provinces and programs that are realistic for you."}
+      ]},
+      {id:"famille", icon:"i-heart", label:"Sponsor my partner", q:"That's a big step. Does your partner already live in Canada?", opts:[
+        {label:"Yes, in Canada", kw:/\byes\b|\bcanada\b|here/, src:"owp",
+         say:["In that case, you can apply from within Canada, as long as you live together here.","During processing, your partner must keep valid status. They can also apply for an open work permit once their permanent residence application is confirmed complete.","Good to know: as the sponsor, you commit to supporting them for 3 years after they become a permanent resident."],
+         svc:"We help with spousal and partner sponsorship applications, so your file is clear and well documented."},
+        {label:"No, abroad", kw:/\bno\b|abroad|outside/, src:"fam",
+         say:["You then apply from abroad, in the family class.","During processing, your partner can apply for a visitor visa to join you. Once in Canada and living with you, they can also apply for an open work permit.","Your sponsorship commitment lasts 3 years from the day they become a permanent resident."],
+         svc:"We help with spousal and partner sponsorship applications, so your file is clear and well documented."},
+        {label:"We're common-law partners", kw:/common.law|not married|unmarried/, src:"cf",
+         say:["To sponsor a common-law partner, you must have lived together for at least 12 consecutive months, without long periods apart.","You'll need to prove it: a shared lease or property, bills, the same address on your IDs…","Gender doesn't matter. What counts is that the relationship is genuine."],
+         svc:"We help with common-law sponsorship applications, including proof of living together."}
+      ]},
+      {id:"statut", icon:"i-refresh", label:"Extend my permit", q:"Let's look at it together. Where is your permit at?", opts:[
+        {label:"It expires soon", kw:/soon|next|week|month|in \d/, src:"maint",
+         say:["Good timing! Apply to extend at least 30 days before it expires.","If you apply before the expiry date, you keep your status: you can stay in Canada and, with a work permit, keep working under the same conditions until a decision.","Be careful if you travel while you wait: the rules change. Best to check before you leave."],
+         svc:"We prepare your extension application with you, so it goes out on time and complete."},
+        {label:"It has already expired", kw:/expired|already|lost|past/, src:"rest",
+         say:["You need to act fast: you generally have 90 days after losing your status to apply to restore it.","Meanwhile, you must stop working or studying until your status is restored and your new permit is issued.","Your application must explain why the permit expired. After 90 days, you generally have to leave Canada."],
+         svc:"We help you apply to restore your status, with a clear explanation of your situation."},
+        {label:"I'm not sure", kw:/not sure|don.t know|no idea|unsure/, src:"rest",
+         say:["Check the expiry date printed on your study or work permit: it's usually also the date your status ends.","If you entered as a visitor without a specific date, your status generally lasts 6 months from the day you entered.","If the date is close or has already passed, don't wait: the deadlines to act are short."],
+         svc:"During the free call, we can check where you stand and what to do next."}
+      ]}
+    ]
+  }
+};
+const TRUST = {
+  fr:[["i-shield","Consultante réglementée (RCIC)"],["i-globe","Consultations en anglais et en espagnol"],["i-calendar","Appel découverte gratuit de 10 min"]],
+  en:[["i-shield","Regulated consultant (RCIC)"],["i-globe","Consultations in English and Spanish"],["i-calendar","Free 10-min intro call"]]
+};
+window.PAGE_T = {
+  fr: {pageTitle:"Westdale Immigration — Accueil",
+    eyebrow:"Consultante réglementée CICC", eyebrowS:"Consultante réglementée CICC",
+    h1a:"Entrée express, PTPD, PCP…", h1b:"Pas besoin de", h1c:"tout comprendre.",
+    lede:"Chaque projet d'immigration est une histoire personnelle. Racontez-nous la vôtre : on vous aide à trouver le bon chemin, à votre rythme.",
+    ledeS:"Chaque projet est une histoire personnelle. Racontez-nous la vôtre, on vous aide à trouver le bon chemin.",
+    noteL:"Une question ?\nC'est par ici.", noteR:"Écrivez comme vous parlez,\non s'occupe du jargon.", noteM:"votre question, c'est par ici",
+    chatLabel:"Discussion Westdale Immigration", team:"Westdale Immigration", status:"Quelques questions pour vous orienter", statusS:"Pour vous orienter",
+    hCaption:"Veronica Sepehr (RCIC, PhD)", hMe:"c'est moi ! 🌶️", reset:"Recommencer", resetLabel:"Recommencer la conversation", hKicker:"derrière chaque dossier", hTitle:"Une histoire, pas un numéro de dossier.",
+    hText1:"Avant d'accompagner des nouveaux arrivants, j'en ai été une : étudiante internationale, puis citoyenne canadienne depuis 2015. Les démarches, je les connais aussi de l'intérieur.",
+    hText2:"Chez Westdale, chaque stratégie s'appuie sur une recherche à jour et part de votre situation, pas d'un modèle tout fait.", hBtn:"Faire connaissance avec Veronica",
+    inputLabel:"Décrivez votre projet", send:"Envoyer", legal:"Informations générales, pas un avis juridique. Vos échanges restent confidentiels.",
+    progKicker:"en bref", progTitle:"Quel programme pour votre projet ?", progLead:"Voici les principales voies pour venir au Canada, résumées simplement. Chacune renvoie vers sa source officielle pour le détail et les règles à jour.",
+    progPhoto:"lac Moraine, Alberta", progChecked:"Liens vérifiés en novembre 2026. Les règles changent souvent : en cas de doute, la source officielle fait foi.",
+    bandTitle:"Pas sûr du programme qui vous correspond ?", bandLead:"Réservez un appel découverte de 10 minutes. On regarde votre situation ensemble, et vous repartez avec une idée claire de la suite.",
+    bandNote:"c'est gratuit !", bandBtn:"Réserver mon appel gratuit"},
+  en: {pageTitle:"Westdale Immigration — Home",
+    eyebrow:"CICC-regulated consultant", eyebrowS:"CICC-regulated consultant",
+    h1a:"Express Entry, PGWP, PNP…", h1b:"No need to", h1c:"figure it all out.",
+    lede:"Every immigration journey is a personal story. Tell us yours, and we'll help you find the right path, at your own pace.",
+    ledeS:"Every journey is a personal story. Tell us yours, and we'll help you find the right path.",
+    noteL:"Got a question?\nStart here.", noteR:"Write the way you talk,\nwe'll handle the jargon.", noteM:"your question starts here",
+    chatLabel:"Westdale Immigration chat", team:"Westdale Immigration", status:"A few questions to point you in the right direction", statusS:"To point you the right way",
+    hCaption:"Veronica Sepehr (RCIC, PhD)", hMe:"that's me! 🌶️", reset:"Start over", resetLabel:"Start the conversation over", hKicker:"behind every file", hTitle:"A story, not a file number.",
+    hText1:"Before helping newcomers, I was one: an international student, then a Canadian citizen since 2015. I know the process from the inside too.",
+    hText2:"At Westdale, every strategy is grounded in up-to-date research and starts from your situation, not a template.", hBtn:"Meet Veronica",
+    inputLabel:"Describe your plans", send:"Send", legal:"General information, not legal advice. Your conversations stay confidential.",
+    progKicker:"in short", progTitle:"Which program fits your plans?", progLead:"Here are the main ways to come to Canada, explained simply. Each one links to its official source for details and current rules.",
+    progPhoto:"Moraine Lake, Alberta", progChecked:"Links checked in November 2026. Rules change often: when in doubt, the official source prevails.",
+    bandTitle:"Not sure which program fits you?", bandLead:"Book a 10-minute intro call. We look at your situation together, and you leave with a clear idea of what's next.",
+    bandNote:"it's free!", bandBtn:"Book my free call"}
+};
+
+const $ = s => document.querySelector(s);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const log = $("#log"), chips = $("#chips"), form = $("#composer"), q = $("#q"), err = $("#err"), resetBtn = $("#reset");
+const small = matchMedia("(max-width:640px)"), calm = matchMedia("(prefers-reduced-motion:reduce)");
+let lang = "fr", step = "start", topic = null, timer = 0, engaged = false;
+const t = () => CHAT[lang];
+const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+const KEYWORDS = [
+  ["famille", /famil|conjoint|epou|\bmari\b|ma femme|parrain|copain|copine|\bchum\b|blonde|fiance|spouse|partner|common.law|sponsor|wife|husband|girlfriend|boyfriend/],
+  ["statut", /prolong|expir|echeance|echu|extension|extend|renouvel|renew|restor|retabli|statut|status/],
+  ["etudier", /etud|ecole|universit|college|study|school|student|admission|pgwp|ptpd|diplom|graduat/],
+  ["travailler", /travail|emploi|\bjob|work|employ|\bpvt\b|\biec\b|embauch|hire|offre|nurse|infirmi/],
+  ["sinstaller", /resid|permanent|install|entree express|express entry|settle|citoyen|citizen|\bpr\b|\brp\b|immigr|\bpnp\b|\bpcp\b|provinc/],
+];
+const scrollIn = () => { if (engaged) form.scrollIntoView({block:"nearest", behavior: calm.matches ? "auto" : "smooth"}); };
+
+function say(text, me) {
+  const p = el("p", "msg" + (me ? " me" : ""));
+  p.append(el("span", "sr", (me ? t().you : t().bot) + " : "), document.createTextNode(text));
+  log.append(p); scrollIn();
+  if (me) resetBtn.hidden = false;
+}
+function botSay(text, then) {
+  const dots = el("div", "msg typing"); dots.setAttribute("aria-hidden", "true");
+  dots.append(el("span"), el("span"), el("span"));
+  log.append(dots); scrollIn();
+  timer = setTimeout(() => { dots.remove(); say(text); if (then) then(); scrollIn(); }, calm.matches ? 120 : 450 + Math.min(text.length * 3, 500));
+}
+function options(list) {
+  const box = el("div", "opts");
+  for (const o of list) {
+    const b = el(o.href ? "a" : "button", "opt" + (o.accent ? " accent" : "") + (o.ghost ? " ghost" : ""));
+    if (o.href) { b.href = o.href; if (o.ext) { b.target = "_blank"; b.rel = "noopener"; } } else b.type = "button";
+    if (o.accent) b.insertAdjacentHTML("beforeend", WD.ic("i-calendar"));
+    if (o.accent2) b.classList.add("next");
+    b.append(el("span", null, o.label));
+    if (!o.ghost) b.insertAdjacentHTML("beforeend", WD.ic(o.out ? "i-ext" : "i-right"));
+    if (o.pick) b.addEventListener("click", () => {
+      if (box.dataset.used) return;
+      box.dataset.used = "1";
+      box.querySelectorAll("button.opt").forEach(x => { if (x !== b) x.setAttribute("aria-disabled", "true"); });
+      b.classList.add("chosen"); o.pick();
+    });
+    box.append(b);
+  }
+  log.append(box); scrollIn();
+}
+const setPh = () => { q.placeholder = step === "start" ? (small.matches ? t().phS : t().ph) : t().phReply; };
+function renderChips() {
+  chips.replaceChildren();
+  for (const tp of t().topics) {
+    const b = el("button", "chip"); b.type = "button";
+    b.insertAdjacentHTML("beforeend", WD.ic(tp.icon)); b.append(el("span", null, tp.label));
+    b.addEventListener("click", () => pickTopic(tp.id));
+    chips.append(b);
+  }
+}
+let opt = null, seen = [];
+const topicOf = () => t().topics.find(x => x.id === topic);
+function botSeq(list, then) {
+  const [first, ...rest] = list;
+  if (first == null) { if (then) then(); return; }
+  botSay(first, () => botSeq(rest, then));
+}
+const ext = (label, key) => ({label, href: OFF[key][lang], ext: true, out: true});
+function matchOpt(id, n) {
+  const i = [CHAT.fr, CHAT.en].map(L => L.topics.find(x => x.id === id).opts.findIndex(o => o.kw.test(n))).find(k => k >= 0);
+  return i == null ? null : t().topics.find(x => x.id === id).opts[i];
+}
+function pickTopic(id, typed) {
+  const tp = t().topics.find(x => x.id === id);
+  engaged = true; topic = id; opt = null; seen = []; chips.hidden = true;
+  const direct = typed ? matchOpt(id, norm(typed)) : null;
+  if (direct) return answer(direct, typed);
+  step = "q1"; setPh();
+  say(typed || tp.label, true);
+  botSay(tp.q, () => options(tp.opts.map(o => ({label: o.label, pick: () => answer(o)}))));
+}
+function answer(o, typed) {
+  opt = o; step = "more"; setPh(); say(typed || o.label, true);
+  botSeq(o.say, () => botSay(t().more, moreOptions));
+}
+function moreOptions() {
+  const list = [];
+  for (const k of ["delais", "frais"]) if (!seen.includes(k)) list.push({label: t().faq[k].label, pick: () => faq(k)});
+  list.push(ext(t().official, opt.src));
+  list.push({label: t().next, accent2: true, pick: () => finish()});
+  options(list);
+}
+function faq(k, typed) {
+  const f = t().faq[k]; seen.push(k); step = "more"; say(typed || f.label, true);
+  botSeq(f.say, () => botSay(t().more2, () => {
+    const list = [ext(f.link, k)];
+    for (const j of ["delais", "frais"]) if (!seen.includes(j)) list.push({label: t().faq[j].label, pick: () => faq(j)});
+    list.push({label: t().next, accent2: true, pick: () => finish()});
+    options(list);
+  }));
+}
+function finish(typed) {
+  step = "done"; setPh(); say(typed || t().next, true);
+  botSeq([opt.svc, t().nextCall], () => options([
+    {label: t().book, href: WD.BOOK, ext: true, accent: true},
+    {label: t().seeSvc, href: "services.html"},
+    {label: t().seePrice, href: "tarifs.html"},
+    ext(t().official, opt.src),
+    {label: t().restart, ghost: true, pick: restart}
+  ]));
+}
+function fallback(text) {
+  step = "start"; setPh(); say(text, true);
+  botSay(t().fallback, () => { options([{label: t().book, href: WD.BOOK, ext: true, accent: true}]); chips.hidden = false; });
+}
+function restart() {
+  clearTimeout(timer);
+  step = "start"; topic = null; opt = null; seen = []; log.replaceChildren(); chips.hidden = false; err.hidden = true; resetBtn.hidden = true; q.value = "";
+  setPh(); say(small.matches ? t().greetS : t().greet);
+}
+const RE_DELAY = /delai|temps|combien de temps|long|attente|quand|how long|processing|wait|time/;
+const RE_FEES = /frais|cout|prix|tarif|combien|\$|fee|cost|price|how much/;
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  const v = q.value.trim();
+  if (!v) { err.textContent = t().empty; err.hidden = false; q.focus(); return; }
+  err.hidden = true; q.value = ""; engaged = true;
+  const n = norm(v);
+  if (step === "q1") {
+    const tp = topicOf(), hitOpt = matchOpt(topic, n);
+    if (hitOpt) return answer(hitOpt, v);
+    const other = KEYWORDS.find(([id, re]) => id !== topic && re.test(n));
+    if (other) return pickTopic(other[0], v);
+    say(v, true);
+    return botSay(t().pick, () => options(tp.opts.map(o => ({label: o.label, pick: () => answer(o)}))));
+  }
+  if (step === "more") {
+    if (RE_DELAY.test(n) && !seen.includes("delais")) return faq("delais", v);
+    if (RE_FEES.test(n) && !seen.includes("frais")) return faq("frais", v);
+    const other = KEYWORDS.find(([id, re]) => id !== topic && re.test(n));
+    if (other) return pickTopic(other[0], v);
+    return finish(v);
+  }
+  const hit = KEYWORDS.find(([, re]) => re.test(n));
+  if (hit) pickTopic(hit[0], v); else fallback(v);
+});
+q.addEventListener("input", () => { err.hidden = true; });
+resetBtn.addEventListener("click", () => {
+  restart();
+  const first = chips.querySelector(".chip"); if (first) first.focus({preventScroll: true});
+  if (engaged) form.closest(".chat").scrollIntoView({block: "nearest", behavior: calm.matches ? "auto" : "smooth"});
+});
+small.addEventListener("change", setPh);
+
+function renderPrograms(l) {
+  const list = $("#prog-list"); list.replaceChildren();
+  for (const p of PROGS) {
+    const d = p[l];
+    const li = el("li", "prog"); li.id = p.id;
+    const icn = el("div", "prog-ic"); icn.style.setProperty("--c", p.c); icn.innerHTML = WD.ic(p.icon);
+    const name = el("div"); name.append(el("h3", null, d.name), el("span", "tag" + (p.qc ? " qc" : ""), d.tag));
+    const desc = el("div", "prog-desc"); desc.append(el("p", null, d.text));
+    const help = el("p", "prog-help"); help.append(document.createTextNode((l === "fr" ? "On peut vous aider : " : "We can help with: ") + d.help + ". "));
+    const more = el("a", null, l === "fr" ? "Voir les services" : "See services"); more.href = "services.html"; help.append(more); desc.append(help);
+    const links = el("div", "prog-links");
+    p.links.forEach(([key], i) => {
+      const a = el("a", "src"); a.href = OFF[key][l]; a.target = "_blank"; a.rel = "noopener";
+      a.append(el("span", null, d.src[i])); a.insertAdjacentHTML("beforeend", WD.ic("i-ext"));
+      links.append(a);
+    });
+    li.append(icn, name, desc, links);
+    list.append(li);
+  }
+}
+function renderTrust(l) {
+  const ul = $("#trust"); ul.replaceChildren();
+  for (const [icon, txt] of TRUST[l]) { const li = el("li"); li.insertAdjacentHTML("beforeend", WD.ic(icon)); li.append(el("span", null, txt)); ul.append(li); }
+}
+window.PAGE_INIT = l => {
+  lang = l; engaged = false;
+  $("#band-btn").href = WD.BOOK;
+  renderTrust(l); renderPrograms(l); renderChips(); restart();
+};
+}
+</script>
+<script src="site.js"></script>
+</body>
+</html>

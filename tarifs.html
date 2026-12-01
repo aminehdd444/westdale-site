@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Westdale Immigration — Tarifs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="description" content="Tarifs et réservation en ligne : appel découverte gratuit de 10 minutes, consultations de 15 à 60 minutes et révisions de dossier.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="site.css">
+</head>
+<body data-page="pricing">
+<div id="site-header"></div>
+
+<!-- Prix et liens de réservation : TidyCal (tidycal.com/westdale). Conditions reprises de la FAQ de westdaleimmigration.com. -->
+<main id="main">
+  <div class="wrap">
+    <header class="page-head">
+      <span class="kicker" data-t="kicker">des tarifs clairs</span>
+      <h1 data-t="title">Tarifs et réservation</h1>
+      <p class="lead" data-t="lead">Choisissez le format qui vous convient et réservez directement en ligne. Pas sûr ? Commencez par l'appel gratuit.</p>
+    </header>
+  </div>
+  <section aria-labelledby="free-title" style="padding-bottom:var(--section-s)">
+    <div class="wrap">
+
+      <section class="featured" aria-labelledby="free-title">
+        <p class="feat-note" aria-hidden="true" data-t="featNote">commencez ici ↓</p>
+        <div>
+          <h3 id="free-title" class="h3f" data-t="freeTitle" style="margin:0;font-weight:600;font-size:clamp(24px,2.6vw,32px);line-height:1.15;letter-spacing:-.025em">Appel découverte</h3>
+          <div class="meta"><span class="chip-s"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span data-t="freeDur">10 min</span></span><span class="chip-s hot" data-t="freePrice">Gratuit</span></div>
+          <p data-t="freeText"></p>
+        </div>
+        <a class="btn btn-red" id="free-btn" target="_blank" rel="noopener"><span data-t="freeBtn">Réserver gratuitement</span><svg class="ic" aria-hidden="true"><use href="#i-right"/></svg></a>
+      </section>
+
+      <div class="groups" id="groups"></div>
+
+      <ul class="notes">
+        <li><svg class="ic" aria-hidden="true"><use href="#i-coins"/></svg><span data-t="n1"></span></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg><span data-t="n2"></span></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-help"/></svg><span><span data-t="n3"></span> <a id="ircc-link" target="_blank" rel="noopener" data-t="n3link">Explorer les programmes sur IRCC</a></span></li>
+      </ul>
+      <p class="fine" data-t="fine"></p>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="band-title">
+    <svg class="band-path" viewBox="0 0 420 160" aria-hidden="true"><path d="M2 150 C 120 150, 260 110, 410 12"/></svg>
+    <div class="wrap">
+      <div>
+        <h2 class="h2" id="band-title" data-t="bandTitle">Vous hésitez entre deux formats ?</h2>
+        <p class="lead" data-t="bandLead"></p>
+      </div>
+      <div>
+        <p class="band-note" aria-hidden="true" data-t="bandNote">on vous guide</p>
+        <a class="btn btn-light" id="band-btn" target="_blank" rel="noopener"><span data-t="bandBtn">Réserver mon appel gratuit</span><svg class="ic" aria-hidden="true"><use href="#i-right"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script>
+{
+const TC = "https://tidycal.com/westdale/";
+const IRCC = {fr:"https://ircc.canada.ca/explorer-programmes/index.asp", en:"https://ircc.canada.ca/explore-programs/index.asp"};
+const GROUPS = [
+  {id:"consult",
+   fr:{title:"Consultations", intro:"Un échange avec une consultante réglementée, à la durée qui vous convient."},
+   en:{title:"Consultations", intro:"A conversation with a regulated consultant, as long as you need."},
+   items:[
+     {slug:"15-minute-meeting", min:15, price:70,
+      fr:{name:"Une question précise", text:"Pour obtenir rapidement de la clarté sur une seule question d'immigration."},
+      en:{name:"One specific question", text:"Quick clarity on a single immigration question."}},
+     {slug:"urgent-consultation", min:20, price:90, urgent:true,
+      fr:{name:"Consultation urgente", text:"Pour les questions qui demandent une réponse dans les 24 prochaines heures. Un créneau est réservé exprès."},
+      en:{name:"Urgent consultation", text:"For questions that need an answer within the next 24 hours. Time is set aside specifically for it."}},
+     {slug:"30-minute-meeting", min:30, price:119,
+      fr:{name:"Consultation de 30 minutes", text:"Une évaluation ciblée de votre admissibilité, avec des recommandations concrètes."},
+      en:{name:"30-minute consultation", text:"A focused eligibility assessment, with concrete recommendations."}},
+     {slug:"60-minute-meeting", min:60, price:224,
+      fr:{name:"Consultation de 60 minutes", text:"Une analyse complète de votre situation, suivie d'un courriel personnalisé qui résume les prochaines étapes."},
+      en:{name:"60-minute consultation", text:"A full review of your situation, followed by a personalized email outlining your next steps."}}
+   ]},
+  {id:"review",
+   fr:{title:"Révisions de dossier", intro:"Vous préparez votre dossier vous-même ? On le relit avec vous avant l'envoi."},
+   en:{title:"Application reviews", intro:"Preparing your application yourself? We review it with you before you submit."},
+   items:[
+     {slug:"noc-and-reference-letter-review", min:30, price:149, popular:true,
+      fr:{name:"Révision CNP et lettres de référence", text:"Vos documents d'emploi peuvent faire ou défaire votre demande. On vérifie votre code CNP et vos lettres pour qu'ils appuient vos points."},
+      en:{name:"NOC and reference letter review", text:"Your NOC and employment documents can make or break your application. We check your NOC code and letters so they support your points."}},
+     {slug:"application-review-now", min:60, price:389,
+      fr:{name:"Révision finale de votre demande", text:"Votre demande est prête à partir ? On passe une heure à la relire avec vous. Un deuxième regard, et l'esprit tranquille avant l'envoi."},
+      en:{name:"Final application review", text:"Is your application ready to go? We spend an hour reviewing it with you. A second set of eyes, and peace of mind before you submit."}}
+   ]}
+];
+window.PAGE_T = {
+  fr:{pageTitle:"Westdale Immigration — Tarifs", kicker:"des tarifs clairs", title:"Tarifs et réservation",
+    lead:"Choisissez le format qui vous convient et réservez directement en ligne. Les consultations se font en anglais ou en espagnol.",
+    featNote:"commencez ici ↓", freeTitle:"Appel découverte", freeDur:"10 min", freePrice:"Gratuit",
+    freeText:"Un café virtuel pour faire connaissance et voir si nous sommes le bon choix pour votre projet. Aucun conseil juridique n'est donné pendant cet appel.",
+    freeBtn:"Réserver gratuitement",
+    n1:"Si vous nous confiez votre dossier après une consultation, son prix est déduit des honoraires de représentation (sauf consultations à tarif réduit).",
+    n2:"Pas de carte de crédit ? PayPal et virement Interac sont acceptés.",
+    n3:"Pour une question simple, les outils gratuits d'IRCC suffisent parfois, et on vous le dira honnêtement.", n3link:"Explorer les programmes sur IRCC",
+    fine:"Prix en dollars canadiens. La réservation et le paiement se font sur TidyCal, notre outil de prise de rendez-vous.",
+    bandTitle:"Vous hésitez entre deux formats ?", bandLead:"Commencez par l'appel gratuit de 10 minutes : on vous dira lequel choisir, sans pression.", bandNote:"on vous guide", bandBtn:"Réserver mon appel gratuit",
+    book:"Réserver", popular:"le plus demandé !", popularChip:"le plus demandé 🌶️", urgent:"Urgent · 24 h", min:"min", price: p => p + " $ CA"},
+  en:{pageTitle:"Westdale Immigration — Pricing", kicker:"clear prices", title:"Pricing and booking",
+    lead:"Pick the format that suits you and book directly online. Consultations are in English or Spanish.",
+    featNote:"start here ↓", freeTitle:"Intro call", freeDur:"10 min", freePrice:"Free",
+    freeText:"A virtual coffee chat to get to know each other and see if we're the right fit for your plans. No legal advice is given during this call.",
+    freeBtn:"Book for free",
+    n1:"If you retain us after a consultation, its fee is deducted from the representation fee (except discounted consultations).",
+    n2:"No credit card? PayPal and Interac e-Transfer are accepted.",
+    n3:"For a simple question, IRCC's free tools are sometimes enough, and we'll tell you honestly.", n3link:"Explore programs on IRCC",
+    fine:"Prices in Canadian dollars. Booking and payment happen on TidyCal, our scheduling tool.",
+    bandTitle:"Torn between two formats?", bandLead:"Start with the free 10-minute call: we'll tell you which one to pick, no pressure.", bandNote:"we'll guide you", bandBtn:"Book my free call",
+    book:"Book", popular:"most popular!", popularChip:"most popular 🌶️", urgent:"Urgent · 24 h", min:"min", price: p => "CA$" + p}
+};
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+window.PAGE_INIT = (l, d) => {
+  document.getElementById("free-btn").href = WD.BOOK;
+  document.getElementById("band-btn").href = WD.BOOK;
+  document.getElementById("ircc-link").href = IRCC[l];
+  // Consultations réservables
+  const root = document.getElementById("groups"); root.replaceChildren();
+  for (const g of GROUPS) {
+    const sec = el("section", "group"); sec.setAttribute("aria-labelledby", "g-" + g.id);
+    const h = el("h3", null, g[l].title); h.id = "g-" + g.id;
+    h.style.cssText = "margin:0 0 8px;font-weight:600;font-size:clamp(24px,2.4vw,30px);letter-spacing:-.025em";
+    sec.append(h, el("p", null, g[l].intro));
+    const ul = el("ul", "items");
+    for (const it of g.items) {
+      const x = it[l]; const li = el("li", "item"); const main = el("div");
+      if (it.popular) {
+        const st = el("p", "sticker", d.popular); st.setAttribute("aria-hidden", "true");
+        st.insertAdjacentHTML("beforeend", '<svg viewBox="0 0 44 22"><path d="M2 6 C 14 4, 28 8, 40 16"/><path d="M31 15 L40 16 L37 8"/></svg>');
+        li.append(st);
+      }
+      const top = el("div", "item-top");
+      top.append(el("h4", null, x.name), el("span", "leader"), el("span", "price", d.price(it.price)));
+      const meta = el("div", "meta");
+      const dur = el("span", "chip-s"); dur.insertAdjacentHTML("beforeend", WD.ic("i-clock")); dur.append(el("span", null, it.min + " " + d.min)); meta.append(dur);
+      if (it.popular) meta.append(el("span", "chip-s hot", d.popularChip));
+      if (it.urgent) { const u = el("span", "chip-s"); u.insertAdjacentHTML("beforeend", WD.ic("i-bolt")); u.append(el("span", null, d.urgent)); meta.append(u); }
+      main.append(top, meta, el("p", null, x.text));
+      const b = el("a", "btn btn-line"); b.href = TC + it.slug; b.target = "_blank"; b.rel = "noopener";
+      b.append(el("span", null, d.book)); b.insertAdjacentHTML("beforeend", WD.ic("i-right"));
+      b.setAttribute("aria-label", d.book + " : " + x.name);
+      li.append(main, b); ul.append(li);
+    }
+    sec.append(ul); root.append(sec);
+  }
+};
+}
+</script>
+<script src="site.js"></script>
+</body>
+</html>

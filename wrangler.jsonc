@@ -1,0 +1,10 @@
+{
+  // Configuration Cloudflare : le site est un ensemble de fichiers statiques, dans le dossier « public ».
+  // Le nom ci-dessous doit être identique au nom du projet dans Cloudflare.
+  "name": "westdale-immigration",
+  "compatibility_date": "2026-11-30",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}
